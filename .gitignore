@@ -1,0 +1,23 @@
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Microsoft Office temporary files
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+*.tmp
+
+# macOS system files
+.DS_Store
+
+# Code editors and IDEs
+.vscode/
+.idea/
+
+# Temporary backup files
+*.bak
+*.swp
