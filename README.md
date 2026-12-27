@@ -65,6 +65,12 @@ Through these laboratory assignments, I aim to:
 - Explore basic programming concepts using Snap!.
 - Learn version control and repository management using Git and GitHub.
 
+## Hobbies and Interests
+
+- Exploring new technologies and learning about computers.
+- Improving my programming and problem-solving skills.
+- Learning new things related to Cybersecurity and IT.
+
 ## Version Control
 
 This repository is maintained using Git and GitHub.
